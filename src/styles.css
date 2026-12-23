@@ -21,7 +21,8 @@
   --img-dim: 1;
   --grain-opacity: 0.05;
   --grain-blend: multiply;
-  color-scheme: light;
+  /* "only" stops mobile browsers from auto-darkening the page. */
+  color-scheme: only light;
 }
 
 [data-theme='dark'] {

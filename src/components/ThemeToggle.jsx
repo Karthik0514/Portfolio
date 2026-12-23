@@ -1,16 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { flushSync } from 'react-dom'
 
 const KEY = 'theme'
 const META = { light: '#f3efe7', dark: '#0e1310' }
-
-function storedTheme() {
-  try {
-    return localStorage.getItem(KEY)
-  } catch {
-    return null
-  }
-}
 
 export default function ThemeToggle() {
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light')
@@ -38,16 +30,6 @@ export default function ThemeToggle() {
       )
     })
   }
-
-  // Follow the system setting until the visitor picks a theme themselves.
-  useEffect(() => {
-    const mq = window.matchMedia('(prefers-color-scheme: dark)')
-    const onChange = (e) => {
-      if (!storedTheme()) commit(e.matches ? 'dark' : 'light')
-    }
-    mq.addEventListener('change', onChange)
-    return () => mq.removeEventListener('change', onChange)
-  }, [])
 
   const toggle = (e) => {
     const next = theme === 'dark' ? 'light' : 'dark'
