@@ -10,6 +10,7 @@ export default function ThemeToggle() {
   const commit = (next) => {
     document.documentElement.dataset.theme = next
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', META[next])
+    document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', next === 'dark' ? 'dark' : 'only light')
     setTheme(next)
   }
 

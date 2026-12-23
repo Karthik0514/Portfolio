@@ -83,8 +83,10 @@ export default function Nav() {
               aria-expanded={open}
               onClick={() => setOpen((o) => !o)}
             >
-              <span />
-              <span />
+              <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+                <path d="M13 18.5h18" />
+                <path d="M13 25.5h18" />
+              </svg>
             </button>
           </div>
         </div>
