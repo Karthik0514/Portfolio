@@ -34,7 +34,7 @@ export const about = {
     'Away from the keyboard, I play cricket competitively, organise events and read widely.',
   ],
   stats: [
-    { value: '05', label: 'Products built' },
+    { value: '07', label: 'Products built' },
     { value: '02', label: 'Internships' },
     { value: '40+', label: 'Technologies' },
     { value: '#2', label: 'Hackathon finish' },
@@ -79,6 +79,34 @@ export const experience = [
 
 export const projects = [
   {
+    title: 'PlotWise',
+    period: '2026',
+    category: 'Geospatial · 3D',
+    description:
+      'A Bangkok building feasibility tool that transforms zoning regulations, plot geometry, road access and building constraints into interactive 3D development envelopes and concept designs.',
+    highlights: [
+      'Builds the permitted 3D envelope floor by floor, with every rule traced to its Thai clause and source.',
+      'Generates up to six condo massing concepts, compared side by side with pass / fail checklists.',
+      'Runs entirely in the browser, backed by 318 unit and property tests.',
+    ],
+    stack: ['TypeScript', 'MapLibre GL', 'terra-draw', 'Clipper2', 'Vitest'],
+    href: 'https://github.com/Karthik0514/PlotWise',
+  },
+  {
+    title: 'F1 Insights Dashboard',
+    period: '2026',
+    category: 'Data · Machine Learning',
+    description:
+      'A Formula 1 analytics dashboard for telemetry analysis, race predictions, performance comparisons and strategy simulations.',
+    highlights: [
+      'Predicts each podium and tests the recommended pit strategy over 300 simulated races, with rain-aware odds.',
+      'Spoiler-free race replays, what-if strategy changes and driver telemetry for every race since 2023.',
+      'Daily strategy races and prediction games with leaderboards, kept current from OpenF1.',
+    ],
+    stack: ['Python', 'FastAPI', 'NumPy', 'SciPy', 'JavaScript'],
+    href: 'https://github.com/Karthik0514/F1-Insights-Dashboard',
+  },
+  {
     title: 'AI-Powered Lead Sales CRM',
     period: '2026',
     category: 'Full-Stack · AI',
@@ -118,6 +146,7 @@ export const projects = [
     ],
     stack: ['OpenCV', 'MediaPipe', 'YOLOv8', 'Tkinter'],
     href: 'https://github.com/Karthik0514/FocusMate',
+    wide: true,
   },
   {
     title: 'Bubble Trouble',

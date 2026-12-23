@@ -17,7 +17,7 @@ export default function Projects() {
             <Reveal
               as="article"
               key={p.title}
-              className={`card project ${i === 2 ? 'project--wide' : 'project--lg'}`}
+              className={`card project ${p.wide ? 'project--wide' : 'project--lg'}`}
               delay={(i % 3) * 0.08}
               onPointerMove={spotlight}
             >
